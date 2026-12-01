@@ -100,11 +100,32 @@
   document.querySelectorAll('a[href="#cotizador"]').forEach((a) => a.addEventListener('click', () => qf.querySelector('.qt[data-t=evento]').click()));
   render();
 
-  // 6) Suscripción a Mailchimp: el formulario se envía en una pestaña nueva (target="_blank")
-  // y aquí mostramos nuestra confirmación con el cupón de bienvenida.
-  $('newsForm').addEventListener('submit', (e) => {
-    const f = e.target; // el navegador ya validó el correo (required + type="email")
-    setTimeout(() => { f.reset(); f.hidden = true; $('newsOk').style.display = 'block'; }, 400); // después del envío
+  // 6) Suscripción a Mailchimp en segundo plano (JSONP): el visitante nunca sale de la página
+  const nf = $('newsForm'), nb = nf.querySelector('button'), nerr = $('newsErr');
+  const gracias = () => {
+    const code = nf.dataset.cupon || '';
+    $('couponCode').textContent = code; $('coupon').hidden = !code;
+    nf.reset(); nf.hidden = true; nerr.hidden = true; $('newsOk').hidden = false;
+  };
+  nf.addEventListener('submit', (e) => {
+    e.preventDefault(); if (nb.disabled) return;
+    const label = nb.textContent, cb = 'mcCb' + Date.now(), s = document.createElement('script');
+    const url = new URL(nf.action.replace('/post?', '/post-json?')); // post-json = versión JSONP
+    new FormData(nf).forEach((v, k) => url.searchParams.set(k, v));  // EMAIL + campo antispam b_...
+    url.searchParams.set('c', cb);
+    nb.disabled = true; nb.textContent = 'Enviando...'; nerr.hidden = true;
+    let done = false;
+    const end = (ok, msg = '') => {
+      if (done) return; done = true; clearTimeout(t); delete window[cb]; s.remove();
+      nb.disabled = false; nb.textContent = label;
+      if (ok) return gracias();
+      nerr.textContent = /valid/i.test(msg) ? 'Revisa tu correo: no parece válido.' : 'No pudimos completar tu suscripción. Inténtalo de nuevo en un momento.';
+      nerr.hidden = false;
+    };
+    const t = setTimeout(() => end(false), 10000);
+    // Éxito, o correo que ya estaba suscrito (Mailchimp responde "error" con "already subscribed")
+    window[cb] = (r) => end(r.result === 'success' || /already subscribed|ya est/i.test(r.msg || ''), r.msg);
+    s.onerror = () => end(false); s.src = url.href; document.head.appendChild(s);
   });
 
   // 7) Acordeón FAQ

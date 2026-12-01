@@ -7,6 +7,8 @@
 <meta name="description" content="Repostería artesanal en San Miguel, El Salvador: flanbudín, tres leches, cheesecake y chocoflan bajos en azúcar y sin conservantes. Pide por WhatsApp. Disfruta y comparte dulzura.">
 <meta name="keywords" content="postres caseros San Miguel, repostería artesanal El Salvador, postres saludables, flanbudín, tres leches, cheesecake, chocoflan, pasteles personalizados, postres para cafeterías">
 <meta name="theme-color" content="#956494">
+<link rel="icon" type="image/png" href="img/logo-misti.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/logo-misti.png">
 <link rel="canonical" href="https://nahum-dev.github.io/misti/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_SV">
@@ -177,7 +179,7 @@
 <header class="nav">
   <!-- LOGO: img/logo-misti.png · PNG con fondo transparente (ej. 200×200 px) -->
   <a href="#inicio" class="logo" aria-label="Misti, inicio">
-    <img src="img/logo-misti.png" alt="Logo de Misti repostería artesanal" width="40" height="40" onerror="this.remove()">Misti
+    <img fetchpriority="high" decoding="async" src="img/logo-misti.png" alt="Logo de Misti repostería artesanal" width="40" height="40" onerror="this.remove()">Misti
   </a>
   <button class="burger" aria-label="Abrir menú" aria-expanded="false"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
   <nav class="links" aria-label="Principal">
@@ -202,7 +204,7 @@
     <figure class="blob">
       <span class="fb" aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#i-flan"/></svg></span>
       <!-- FOTO PRINCIPAL: img/flanbudin.jpg · cuadrada 1:1 (ej. 1000×1000 px). Sin lazy por ser la imagen principal -->
-      <img src="img/flanbudin.jpg" alt="Flanbudín casero con caramelo artesanal, postre estrella de Misti en San Miguel" width="560" height="560" onerror="this.remove()">
+      <img fetchpriority="high" decoding="async" src="img/flanbudin.jpg" alt="Flanbudín casero con caramelo artesanal, postre estrella de Misti en San Miguel" width="560" height="560" onerror="this.remove()">
       <figcaption class="badge"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg> Postre estrella</figcaption>
     </figure>
   </div>
@@ -222,49 +224,49 @@
     <div class="grid">
       <article class="card" data-name="Flanbudín" data-cat="estrella clasicos">
         <!-- FOTO DEL POSTRE: img/flanbudin.jpg · horizontal 4:3 (ej. 1200×900 px) -->
-        <div class="ph"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-flan"/></svg></span><img src="img/flanbudin.jpg" alt="Flanbudín cremoso con caramelo artesanal" loading="lazy" onerror="this.remove()"></div>
+        <div class="ph"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-flan"/></svg></span><img decoding="async" width="1200" height="900" src="img/flanbudin.jpg" alt="Flanbudín cremoso con caramelo artesanal" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="tag t-y"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg> Más Pedido</span><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg> Bajo en Azúcar</span>
         <h3>Flanbudín</h3><p>Textura cremosa y caramelo artesanal que se derrite en cada cucharada.</p>
         <div class="buy"><label class="sr" for="p-flanbudin">Presentación de Flanbudín</label><select class="unit" id="p-flanbudin"><option value="1.75">Porción — $1.75</option><option value="6.00">3–4 porc. — $6.00</option><option value="8.00">5–7 porc. — $8.00</option><option value="13.00">9–12 porc. — $13.00</option><option value="16.00">13–15 porc. — $16.00</option><option value="20.00">16–19 porc. — $20.00</option><option value="22.00">19–22 porc. — $22.00</option></select><button class="btn btn-p add"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg> Agregar al pedido</button></div></div>
       </article>
       <article class="card" data-name="Tres Leches" data-cat="clasicos">
         <!-- FOTO DEL POSTRE: img/tres-leches.jpg · horizontal 4:3 (ej. 1200×900 px) -->
-        <div class="ph"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-slice"/></svg></span><img src="img/tres-leches.jpg" alt="Pastel tres leches esponjoso casero en San Miguel" loading="lazy" onerror="this.remove()"></div>
+        <div class="ph"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-slice"/></svg></span><img decoding="async" width="1200" height="900" src="img/tres-leches.jpg" alt="Pastel tres leches esponjoso casero en San Miguel" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg> Bajo en Azúcar</span>
         <h3>Tres Leches</h3><p>El clásico esponjoso, con un dulzor equilibrado que no empalaga.</p>
         <div class="buy"><label class="sr" for="p-tres-leches">Presentación de Tres Leches</label><select class="unit" id="p-tres-leches"><option value="2.25">Porción — $2.25</option><option value="11.00">6–7 porc. — $11.00</option><option value="16.00">12–14 porc. — $16.00</option><option value="20.00">15–18 porc. — $20.00</option><option value="25.00">19–21 porc. — $25.00</option></select><button class="btn btn-p add"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg> Agregar al pedido</button></div></div>
       </article>
       <article class="card" data-name="Cheesecake" data-cat="clasicos">
         <!-- FOTO DEL POSTRE: img/cheesecake.jpg · horizontal 4:3 (ej. 1200×900 px) -->
-        <div class="ph"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-cupcake"/></svg></span><img src="img/cheesecake.jpg" alt="Cheesecake cremoso con base crujiente y toppings naturales" loading="lazy" onerror="this.remove()"></div>
+        <div class="ph"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-cupcake"/></svg></span><img decoding="async" width="1200" height="900" src="img/cheesecake.jpg" alt="Cheesecake cremoso con base crujiente y toppings naturales" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg> Bajo en Azúcar</span>
         <h3>Cheesecake</h3><p>Cremoso, con base crujiente y toppings naturales.</p>
         <div class="buy"><label class="sr" for="p-cheesecake">Presentación de Cheesecake</label><select class="unit" id="p-cheesecake"><option value="2.50">Porción — $2.50</option><option value="6.00">2–3 porc. — $6.00</option><option value="9.00">4–5 porc. — $9.00</option><option value="12.00">5–7 porc. — $12.00</option><option value="16.00">8–9 porc. — $16.00</option><option value="18.00">9–10 porc. — $18.00</option><option value="22.00">12–14 porc. — $22.00</option><option value="25.00">15–18 porc. — $25.00</option></select><button class="btn btn-p add"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg> Agregar al pedido</button></div></div>
       </article>
       <article class="card" data-name="Pasteles Personalizados" data-cat="clasicos">
         <!-- FOTO DEL POSTRE: img/pasteles-personalizados.jpg · horizontal 4:3 (ej. 1200×900 px) -->
-        <div class="ph"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-cake"/></svg></span><img src="img/pasteles-personalizados.jpg" alt="Pastel personalizado para cumpleaños y eventos en San Miguel" loading="lazy" onerror="this.remove()"></div>
+        <div class="ph"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-cake"/></svg></span><img decoding="async" width="1200" height="900" src="img/pasteles-personalizados.jpg" alt="Pastel personalizado para cumpleaños y eventos en San Miguel" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-gift"/></svg> A tu medida</span>
         <h3>Pasteles Personalizados</h3><p>Diseños únicos hechos a medida para tu celebración. Cotizamos según tamaño, sabor y decoración.</p>
         <p class="note">Precio según cotización</p><a class="btn btn-p" href="#cotizador">Cotizar pastel</a></div>
       </article>
       <article class="card" data-name="Fresas con Crema" data-cat="clasicos">
         <!-- FOTO DEL POSTRE: img/fresas-con-crema.jpg · horizontal 4:3 (ej. 1200×900 px) -->
-        <div class="ph"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-berry"/></svg></span><img src="img/fresas-con-crema.jpg" alt="Fresas con crema frescas y ligeras" loading="lazy" onerror="this.remove()"></div>
+        <div class="ph"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-berry"/></svg></span><img decoding="async" width="1200" height="900" src="img/fresas-con-crema.jpg" alt="Fresas con crema frescas y ligeras" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg> Bajo en Azúcar</span>
         <h3>Fresas con Crema</h3><p>Frescas, ligeras e irresistibles.</p>
         <div class="buy"><label class="sr" for="p-fresas">Presentación de Fresas con Crema</label><select class="unit" id="p-fresas"><option value="2.75">Vaso 12 oz — $2.75</option><option value="3.25">Vaso 14 oz — $3.25</option></select><button class="btn btn-p add"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg> Agregar al pedido</button></div></div>
       </article>
       <article class="card" data-name="Chocoflan" data-cat="clasicos">
         <!-- FOTO DEL POSTRE: img/chocoflan.jpg · horizontal 4:3 (ej. 1200×900 px) -->
-        <div class="ph"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-choco"/></svg></span><img src="img/chocoflan.jpg" alt="Chocoflan casero, combinación de pastel de chocolate y flan" loading="lazy" onerror="this.remove()"></div>
+        <div class="ph"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-choco"/></svg></span><img decoding="async" width="1200" height="900" src="img/chocoflan.jpg" alt="Chocoflan casero, combinación de pastel de chocolate y flan" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg> Bajo en Azúcar</span>
         <h3>Chocoflan</h3><p>La combinación perfecta de chocolate y flan casero. Solo venta entero.</p>
         <div class="buy"><label class="sr" for="p-chocoflan">Presentación de Chocoflan</label><select class="unit" id="p-chocoflan"><option value="6.00">3 porc. — $6.00</option><option value="8.00">4–5 porc. — $8.00</option><option value="16.00">10–12 porc. — $16.00</option><option value="20.00">15–18 porc. — $20.00</option></select><button class="btn btn-p add"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg> Agregar al pedido</button></div></div>
       </article>
       <article class="card" data-name="Pan de Zanahoria Saludable" data-cat="saludable">
         <!-- FOTO DEL POSTRE: img/postres-saludables.jpg · horizontal 4:3 (ej. 1200×900 px) -->
-        <div class="ph"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg></span><img src="img/postres-saludables.jpg" alt="Pan de zanahoria saludable con topping de chocolate, bajo en azúcar" loading="lazy" onerror="this.remove()"></div>
+        <div class="ph"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg></span><img decoding="async" width="1200" height="900" src="img/postres-saludables.jpg" alt="Pan de zanahoria saludable con topping de chocolate, bajo en azúcar" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="tag t-y"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg> Línea Fit</span><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg> Bajo en Azúcar</span>
         <h3>Pan de Zanahoria Saludable</h3><p>Bizcocho artesanal de zanahoria bajo en azúcar y sin conservantes, cubierto con topping de chocolate. Rinde de 4 a 5 porciones.</p>
         <div class="buy"><span class="price">$10.00</span><button class="btn btn-p add" data-price="10.00"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg> Agregar al pedido</button></div></div>
@@ -272,7 +274,7 @@
       <article class="card" data-name="Vasito Saludable" data-cat="saludable">
         <!-- FOTO DEL POSTRE: img/vasito-saludable.jpg · horizontal 4:3 (ej. 1200×900 px) -->
         <!-- SUBIR FOTO DEL VASITO SALUDABLE AQUÍ -->
-        <div class="ph"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-cupcake"/></svg></span><img src="img/vasito-saludable.jpg" alt="Vasito de pan de zanahoria saludable con frosting de queso crema, 12 oz" loading="lazy" onerror="this.remove()"></div>
+        <div class="ph"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-cupcake"/></svg></span><img decoding="async" width="1200" height="900" src="img/vasito-saludable.jpg" alt="Vasito de pan de zanahoria saludable con frosting de queso crema, 12 oz" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="tag t-y"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg> Línea Fit</span><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg> Bajo en Azúcar</span>
         <h3>Vasito Saludable</h3><p>Delicioso vasito de pan de zanahoria saludable con suave frosting de queso crema. Presentación individual de 12 oz, ideal para un antojo sin culpa.</p>
         <div class="buy"><span class="price">$3.75</span><button class="btn btn-p add" data-price="3.75"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg> Agregar al pedido</button></div></div>
@@ -300,7 +302,7 @@
   <div class="wrap about">
     <figure class="founder">
       <!-- FOTO FUNDADORA: img/gennessy-garcia.jpg · vertical 4:5 (ej. 900×1125 px) -->
-      <div class="ph portrait"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span><img src="img/gennessy-garcia.jpg" alt="Gennessy García, fundadora de Misti, repostería artesanal en San Miguel" loading="lazy" onerror="this.remove()"></div>
+      <div class="ph portrait"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span><img decoding="async" width="900" height="1125" src="img/gennessy-garcia.jpg" alt="Gennessy García, fundadora de Misti, repostería artesanal en San Miguel" loading="lazy" onerror="this.remove()"></div>
       <figcaption>Gennessy García<small>Fundadora de Misti</small></figcaption>
     </figure>
     <div class="about-text">
@@ -364,13 +366,13 @@
     <h3 class="gh">Momentos Misti</h3>
     <div class="gal">
       <!-- FOTO: img/momento-1.jpg · cuadrada 1:1 (ej. 800×800 px), entregas y clientes -->
-      <div class="ph sq"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span><img src="img/momento-1.jpg" alt="Momento Misti 1: entrega de postres caseros en San Miguel" loading="lazy" onerror="this.remove()"></div>
+      <div class="ph sq"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span><img decoding="async" width="800" height="800" src="img/momento-1.jpg" alt="Momento Misti 1: entrega de postres caseros en San Miguel" loading="lazy" onerror="this.remove()"></div>
       <!-- FOTO: img/momento-2.jpg · cuadrada 1:1 (ej. 800×800 px), entregas y clientes -->
-      <div class="ph sq"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span><img src="img/momento-2.jpg" alt="Momento Misti 2: entrega de postres caseros en San Miguel" loading="lazy" onerror="this.remove()"></div>
+      <div class="ph sq"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span><img decoding="async" width="800" height="800" src="img/momento-2.jpg" alt="Momento Misti 2: entrega de postres caseros en San Miguel" loading="lazy" onerror="this.remove()"></div>
       <!-- FOTO: img/momento-3.jpg · cuadrada 1:1 (ej. 800×800 px), entregas y clientes -->
-      <div class="ph sq"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span><img src="img/momento-3.jpg" alt="Momento Misti 3: entrega de postres caseros en San Miguel" loading="lazy" onerror="this.remove()"></div>
+      <div class="ph sq"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span><img decoding="async" width="800" height="800" src="img/momento-3.jpg" alt="Momento Misti 3: entrega de postres caseros en San Miguel" loading="lazy" onerror="this.remove()"></div>
       <!-- FOTO: img/momento-4.jpg · cuadrada 1:1 (ej. 800×800 px), entregas y clientes -->
-      <div class="ph sq"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span><img src="img/momento-4.jpg" alt="Momento Misti 4: entrega de postres caseros en San Miguel" loading="lazy" onerror="this.remove()"></div>
+      <div class="ph sq"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span><img decoding="async" width="800" height="800" src="img/momento-4.jpg" alt="Momento Misti 4: entrega de postres caseros en San Miguel" loading="lazy" onerror="this.remove()"></div>
     </div>
     <div class="grev"><p><b>¿Ya probaste Misti?</b> Déjanos tu reseña en Google</p>
       <a class="btn btn-p" href="https://g.page/r/Cdgqmpmc1iw6EBM/review" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg> Dejar mi reseña en Google</a></div>
@@ -383,19 +385,19 @@
     <p class="sub">Postres caseros y saludables en San Miguel, directo a tu feed.</p>
     <div class="grid feed">
       <!-- FOTO: img/social-1.jpg · cuadrada 1:1 (ej. 800×800 px) -->
-      <article class="card"><div class="ph sq"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg></span><img src="img/social-1.jpg" alt="Publicación de Misti en Instagram: postres saludables de Misti" loading="lazy" onerror="this.remove()"></div>
+      <article class="card"><div class="ph sq"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg></span><img decoding="async" width="800" height="800" src="img/social-1.jpg" alt="Publicación de Misti en Instagram: postres saludables de Misti" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg> Instagram · @misti.sv</span><p>¡Date un antojo sin culpa! Los postres saludables llegaron a Misti, deliciosos y pensados para cuidarte.</p>
         <a class="btn btn-s" href="https://www.instagram.com/p/DfLB8MKIIuF/" target="_blank" rel="noopener noreferrer">Ver en Instagram</a></div></article>
       <!-- FOTO: img/social-2.jpg · cuadrada 1:1 (ej. 800×800 px) -->
-      <article class="card"><div class="ph sq"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg></span><img src="img/social-2.jpg" alt="Publicación de Misti en Instagram Reel: mesa de postres para eventos" loading="lazy" onerror="this.remove()"></div>
+      <article class="card"><div class="ph sq"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg></span><img decoding="async" width="800" height="800" src="img/social-2.jpg" alt="Publicación de Misti en Instagram Reel: mesa de postres para eventos" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg> Instagram Reel · @misti.sv</span><p>En Misti amamos los postres y también las reacciones de los cumpleañeros. Cotiza tu mesa de postres para eventos.</p>
         <a class="btn btn-s" href="https://www.instagram.com/reel/De8EqWDhpfg/" target="_blank" rel="noopener noreferrer">Ver en Instagram</a></div></article>
       <!-- FOTO: img/social-3.jpg · cuadrada 1:1 (ej. 800×800 px) -->
-      <article class="card"><div class="ph sq"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg></span><img src="img/social-3.jpg" alt="Publicación de Misti en Instagram: pastel personalizado para fiesta" loading="lazy" onerror="this.remove()"></div>
+      <article class="card"><div class="ph sq"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg></span><img decoding="async" width="800" height="800" src="img/social-3.jpg" alt="Publicación de Misti en Instagram: pastel personalizado para fiesta" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg> Instagram · @misti.sv</span><p>Un diseño soñado para una fiesta de ensueño. Si tienes una idea en mente, en Misti la hacemos realidad.</p>
         <a class="btn btn-s" href="https://www.instagram.com/p/DbpSwQkDqRj/" target="_blank" rel="noopener noreferrer">Ver en Instagram</a></div></article>
       <!-- FOTO: img/social-4.jpg · cuadrada 1:1 (ej. 800×800 px) -->
-      <article class="card"><div class="ph sq"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-tiktok"/></svg></span><img src="img/social-4.jpg" alt="Publicación de Misti en TikTok: postres artesanales de Misti" loading="lazy" onerror="this.remove()"></div>
+      <article class="card"><div class="ph sq"><span class="fb"><svg class="ic" aria-hidden="true"><use href="#i-tiktok"/></svg></span><img decoding="async" width="800" height="800" src="img/social-4.jpg" alt="Publicación de Misti en TikTok: postres artesanales de Misti" loading="lazy" onerror="this.remove()"></div>
         <div class="body"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-tiktok"/></svg> TikTok · @misti.sv</span><p>Les recordamos que nuestros postres son los más deliciosos e irresistibles. ¡Disfruta y comparte dulzura!</p>
         <a class="btn btn-s" href="https://vt.tiktok.com/ZSpTBSm5S/" target="_blank" rel="noopener noreferrer">Ver en TikTok</a></div></article>
     </div>
@@ -443,20 +445,28 @@
   <div class="wrap"><div class="news">
     <h2>Dulzura que te cuida: Únete a nuestra comunidad</h2>
     <p>Recibe novedades, promociones y tu cupón de bienvenida.</p>
-    <form id="newsForm" action="https://google.us15.list-manage.com/subscribe/post?u=16cd89d33629c951489514049&amp;id=eb66a66173&amp;f_id=00e3c2e1f0" method="post" target="_blank">
+    <!-- CUPÓN: escribe en data-cupon el código de descuento de bienvenida (si queda vacío, la tarjeta no muestra código) -->
+    <form id="newsForm" action="https://google.us15.list-manage.com/subscribe/post?u=16cd89d33629c951489514049&amp;id=eb66a66173&amp;f_id=00e3c2e1f0" method="post" data-cupon="MISTI10">
       <input type="email" name="EMAIL" placeholder="tu@correo.com" required aria-label="Correo electrónico">
       <!-- Campo antispam obligatorio de Mailchimp: no borrar ni rellenar -->
       <div aria-hidden="true" style="position: absolute; left: -5000px;"><input type="text" name="b_16cd89d33629c951489514049_eb66a66173" tabindex="-1" value=""></div>
       <button class="btn btn-wa" type="submit">Quiero mi cupón de bienvenida</button>
     </form>
-    <p class="ok" id="newsOk" role="status">¡Gracias! Revisa tu correo: tu cupón de bienvenida va en camino.</p>
+    <br>
+    <p class="mc-err" id="newsErr" role="alert" hidden></p>
+    <div class="mc-card" id="newsOk" role="status" aria-live="polite" hidden>
+      <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
+      <h3>¡Gracias por unirte a Misti!</h3>
+      <p>Ya eres parte de nuestra comunidad. Pronto recibirás novedades y promociones directo en tu correo.</p>
+      <div class="coupon" id="coupon" hidden><small>Tu cupón de bienvenida</small><b id="couponCode"></b></div>
+    </div>
   </div></div>
 </section>
 </main>
 
 <footer>
   <div class="wrap foot">
-    <div><p class="logo"><img src="img/logo-misti.png" alt="Logo de Misti" width="40" height="40" onerror="this.remove()">Misti</p><p>Disfruta y comparte dulzura.</p></div>
+    <div><p class="logo"><img loading="lazy" decoding="async" src="img/logo-misti.png" alt="Logo de Misti" width="40" height="40" onerror="this.remove()">Misti</p><p>Disfruta y comparte dulzura.</p></div>
     <address>
       <a href="https://wa.me/50360565800"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg> WhatsApp: +503 6056-5800</a>
       <a href="https://www.instagram.com/misti.sv" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg> @misti.sv</a>

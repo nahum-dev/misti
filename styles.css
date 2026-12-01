@@ -201,7 +201,6 @@ address a,address span{display:flex;align-items:center;gap:.5rem}
 .news p{max-width:52ch;margin:0 auto 1.4rem}
 .news form{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center}
 .news input{flex:1 1 240px;max-width:360px;padding:.85rem 1.2rem;border-radius:999px;border:0;font:inherit}
-.news .ok{display:none;font-weight:800;font-size:1.15rem;margin:0 auto}
 @media(min-width:860px){.gal{grid-template-columns:repeat(4,1fr)}}
 
 /* ===== Producción: selector único, notas, retiro ===== */
@@ -214,3 +213,16 @@ address a,address span{display:flex;align-items:center;gap:.5rem}
 
 .price{font:600 1.5rem var(--f-titulo);color:var(--morado)}
 .follow{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-top:2rem}
+
+.logo img{width:40px;height:40px;object-fit:contain}
+/* Confirmación de suscripción */
+.news .btn:disabled{opacity:.7;cursor:progress;transform:none}
+.mc-card{max-width:460px;margin:0 auto;background:var(--crema);color:var(--choco);border-radius:36px 24px 36px 24px;padding:1.8rem 1.4rem;box-shadow:0 14px 30px -14px rgba(10,7,7,.5);animation:pop .5s both}
+.mc-card[hidden],.coupon[hidden],.mc-err[hidden]{display:none}
+.mc-card .ic{width:2.4rem;height:2.4rem;color:var(--morado)}
+.mc-card h3{font-size:1.5rem;margin:.4rem 0}
+.mc-card p{margin:0 auto .8rem}
+.coupon{margin-top:1rem;padding:.9rem 1rem;border:2px dashed var(--morado);border-radius:20px;background:#fff}
+.coupon small{display:block;font-weight:800;color:var(--cacao)}
+.coupon b{display:inline-block;margin-top:.3rem;padding:.3rem 1rem;border-radius:999px;background:var(--flan);color:var(--tinta);font:700 1.4rem var(--f-titulo);letter-spacing:.08em}
+.mc-err{display:inline-block;margin:1rem auto 0;padding:.5rem 1rem;border-radius:999px;background:var(--flan);color:var(--tinta);font-weight:800}
